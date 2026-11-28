@@ -1,4 +1,5 @@
 animal_id,shelter_name,area,breed,is_mixed_breed,sex,body_type,color,age_class,sterilized,photo_url,found_place,open_date,shelter_address,shelter_tel
+83536,桃園市動物保護教育園區,桃園市動物保護教育園區,混種犬,1,M,MEDIUM,黑色,ADULT,T,https://www.pet.gov.tw/upload/pic/5db8d928-a0d2-4945-9a9e-6b5e6dae6029.JPG,月眉里月桃路６１５巷,2024-01-11,桃園市新屋區永興里3鄰藻礁路1668號,(03)4861760
 475345,新竹縣動物保護教育園區,新竹縣動物保護教育園區,混種犬,1,M,MEDIUM,虎斑色,ADULT,T,https://www.pet.gov.tw/upload/pic/1795145691829.png,,2026-11-19,新竹縣竹北市縣政五街192號,(03)5519548
 475543,新竹縣動物保護教育園區,新竹縣動物保護教育園區,混種犬,1,M,BIG,黑色,ADULT,T,https://www.pet.gov.tw/upload/pic/1795408794047.png,,2026-11-20,新竹縣竹北市縣政五街192號,(03)5519548
 475700,雲林縣流浪動物收容所,雲林縣流浪動物收容所,混種犬,1,M,BIG,白色,ADULT,T,https://www.pet.gov.tw/upload/pic/1795651006369.png,二崙鄉大義村,2026-11-27,雲林縣斗六市雲林路二段517號,(05)5523300
@@ -24,7 +25,6 @@ animal_id,shelter_name,area,breed,is_mixed_breed,sex,body_type,color,age_class,s
 476112,臺東縣動物收容中心,臺東縣動物收容中心,混種犬,1,M,SMALL,黑黃色,CHILD,N,https://www.pet.gov.tw/upload/pic/1795679297656.png,,2026-11-26,臺東縣臺東市中華路4段999巷600號,(089)362011
 476113,臺東縣動物收容中心,臺東縣動物收容中心,混種犬,1,F,SMALL,黑色,CHILD,N,https://www.pet.gov.tw/upload/pic/1795679335966.png,,2026-11-26,臺東縣臺東市中華路4段999巷600號,(089)362011
 467357,花蓮縣狗貓躍動園區,花蓮縣狗貓躍動園區,混種犬,1,F,MEDIUM,黑色,ADULT,T,https://www.pet.gov.tw/upload/pic/1788848711288.png,,2026-10-29,花蓮縣鳳林鎮林榮里永豐路255號,(03)8421452
-476100,桃園市動物保護教育園區,桃園市動物保護教育園區,混種犬,1,M,MEDIUM,黑白色,ADULT,T,https://www.pet.gov.tw/upload/pic/1795677872779.png,內海里潮音北路１０３巷,,桃園市新屋區永興里3鄰藻礁路1668號,(03)4861760
 476099,基隆市寵物銀行,基隆市寵物銀行,混種犬,1,M,BIG,黑色,ADULT,T,https://www.pet.gov.tw/upload/pic/1795677727645.png,華新二路,2026-11-26,基隆市七堵區大華三路45-12號(欣欣安樂園旁),(02)24560148
 474294,新北市中和區公立動物之家,新北市中和區公立動物之家,混種犬,1,F,MEDIUM,黃色,ADULT,T,https://www.pet.gov.tw/upload/pic/1794302055298.png,,,新北市中和區興南路三段100號,(02)86685547
 476054,金門縣動物收容中心,金門縣動物收容中心,混種犬,1,M,MEDIUM,黑色,ADULT,F,https://www.pet.gov.tw/upload/pic/1795672375170.png,金沙鎮汶沙里五福街,2026-11-24,金門縣金湖鎮裕民農莊20號,(082)336625
@@ -2428,7 +2428,6 @@ animal_id,shelter_name,area,breed,is_mixed_breed,sex,body_type,color,age_class,s
 285943,新北市新店區公立動物之家,新北市新店區公立動物之家,混種犬,1,M,MEDIUM,黑色,ADULT,T,https://www.pet.gov.tw/upload/pic/1757051944535.png,直潭活動中心,2022-12-09,新北市新店區安泰路235號,(02)22159462
 451091,宜蘭縣流浪動物中途之家,宜蘭縣流浪動物中途之家,混種犬,1,M,BIG,虎斑色,ADULT,F,https://www.pet.gov.tw/upload/pic/1777538260729.png,公正路,2026-04-30,宜蘭縣五結鄉成興村利寶路60號,(03)9602350620
 445982,宜蘭縣流浪動物中途之家,宜蘭縣流浪動物中途之家,混種犬,1,M,BIG,黃色,ADULT,N,https://www.pet.gov.tw/upload/pic/1773817639122.png,再連路,2026-03-18,宜蘭縣五結鄉成興村利寶路60號,(03)9602350620
-453032,嘉義市動物保護教育園區,嘉義市動物保護教育園區,混種犬,1,F,MEDIUM,虎斑色,ADULT,T,https://www.pet.gov.tw/upload/pic/1778834420332.png,徐州五街113號,2026-05-16,嘉義市彌陀路31號,(05)2168661
 461065,臺南市動物之家善化站,臺南市動物之家善化站,混種犬,1,F,BIG,黑色,ADULT,N,https://www.pet.gov.tw/upload/pic/1784255664176.png,文新里文化路388號,2026-07-17,臺南市善化區昌隆里東勢寮1-19號,(06)5832399
 389861,苗栗縣動物保護教育園區,苗栗縣動物保護教育園區,混種犬,1,F,BIG,黃色,ADULT,T,https://www.pet.gov.tw/upload/pic/1751936882125.png,造橋鄉談文村,2025-02-03,苗栗縣銅鑼鄉朝陽村6鄰朝北55-1號(地圖：https:／／goo.gl/maps/Bd4sckpEPsrof7Qb8),(037)558228
 199245,新竹市動物保護教育園區,新竹市動物保護教育園區,混種犬,1,M,SMALL,三花色,CHILD,T,https://www.pet.gov.tw/upload/pic/3387b6fd-b855-418f-a4ae-a7e5cc057be1.jpg,高峰路,2021-03-27,新竹市南寮里海濱路250號,(03)5368329
@@ -5234,7 +5233,6 @@ animal_id,shelter_name,area,breed,is_mixed_breed,sex,body_type,color,age_class,s
 36149,新北市五股區公立動物之家,新北市五股區公立動物之家,混種犬,1,F,MEDIUM,黃色,ADULT,F,https://www.pet.gov.tw/upload/pic/be0e3232-de45-41fe-8615-2f919a9c7b42.jpg,文化北路,2021-10-05,新北市五股區外寮路9-9號,(02)82925265
 342808,高雄市壽山動物保護教育園區,高雄市壽山動物保護教育園區,混種犬,1,F,BIG,黃色,ADULT,F,https://www.pet.gov.tw/upload/pic/1705219335656.png,,2024-01-03,高雄市鼓山區萬壽路350號,(07)5519059
 313461,桃園市動物保護教育園區,桃園市動物保護教育園區,混種犬,1,M,SMALL,黑色,CHILD,F,https://www.pet.gov.tw/upload/pic/1687165382105.png,瑞仁路,2024-01-11,桃園市新屋區永興里3鄰藻礁路1668號,(03)4861760
-83536,桃園市動物保護教育園區,桃園市動物保護教育園區,混種犬,1,M,MEDIUM,黑色,ADULT,F,https://www.pet.gov.tw/upload/pic/5db8d928-a0d2-4945-9a9e-6b5e6dae6029.JPG,月眉里月桃路６１５巷,2024-01-11,桃園市新屋區永興里3鄰藻礁路1668號,(03)4861760
 54622,桃園市動物保護教育園區,桃園市動物保護教育園區,混種犬,1,F,MEDIUM,黑色,ADULT,T,https://www.pet.gov.tw/upload/pic/e6223873-ba61-4412-88de-a3ddbc252851.JPG,雙龍街,2018-06-30,桃園市新屋區永興里3鄰藻礁路1668號,(03)4861760
 49972,桃園市動物保護教育園區,桃園市動物保護教育園區,混種犬,1,F,MEDIUM,黑色,ADULT,T,https://www.pet.gov.tw/upload/pic/593c7c6f-5c8d-4765-9441-f128a0a09503.JPG,三元里三聖宮停車場,2018-05-23,桃園市新屋區永興里3鄰藻礁路1668號,(03)4861760
 92308,桃園市動物保護教育園區,桃園市動物保護教育園區,混種犬,1,M,SMALL,黑色,ADULT,F,https://www.pet.gov.tw/upload/pic/22b2fbb8-7f67-4685-a81c-47d3f017e8db.JPG,大平里民治十八街120巷對面,2023-11-23,桃園市新屋區永興里3鄰藻礁路1668號,(03)4861760
