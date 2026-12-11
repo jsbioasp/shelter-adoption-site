@@ -4,6 +4,8 @@ A Streamlit site for the course's shelter-adoption models and findings. Upload a
 dog's data, photo, or both for a live prediction; browse real adoptable dogs from
 Taiwan's open-data feed; read the experiments behind the numbers.
 
+**Live site:** https://shelter-adoption-site-7q4wiutjdappd29zxnno5yo.streamlit.app/
+
 This is the **capstone reference site** for Module 7. Students co-own it: each
 person owns one or two sections and ships changes via pull requests to `main`.
 
